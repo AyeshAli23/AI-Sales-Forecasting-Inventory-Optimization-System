@@ -44,6 +44,8 @@ To forecast monthly sales using historical data and provide business insights vi
 Ayoob Haroon
 +
 Mehfil
++
+Syed Ayesh Ali
 
 ---
 
